@@ -1,0 +1,6 @@
+{
+  "name": "Two Tree Cafe - العاشر من رمضان",
+  "description": "الموقع الرسمي لكافيه Two Tree (Sweet Time) في مدينة العاشر من رمضان - تصفح المنيو واطلب أونلاين واستخدم المساعد الذكي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
